@@ -44,15 +44,9 @@
     },
     {
       "matchManagers": ["gomod"],
-      "matchPackageNames": ["k8s.io/legacy-cloud-providers"],
+      "matchDepTypes": ["golang", "toolchain"],
       "enabled": false,
-      "description": "Archived upstream, no release matches newer k8s versions"
-    },
-    {
-      "matchManagers": ["dockerfile", "gomod"],
-      "matchPackageNames": ["golang", "go"],
-      "groupName": "golang toolchain",
-      "description": "Keep the go.mod `go` directive and the Dockerfile golang base image in sync"
+      "description": "The go/toolchain directives follow the Kubernetes release, set by hack/set-k8s-version.sh"
     },
     {
       "matchManagers": ["github-actions"],

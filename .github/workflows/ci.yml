@@ -23,6 +23,7 @@ jobs:
           - "1.35.12" # renovate: datasource=go depName=k8s.io/kubernetes
           - "1.36.8" # renovate: datasource=go depName=k8s.io/kubernetes
           - "1.37.4" # renovate: datasource=go depName=k8s.io/kubernetes
+          - "1.38.0" # renovate: datasource=go depName=k8s.io/kubernetes
     name: test (k8s ${{ matrix.k8s }})
     steps:
       - uses: actions/checkout@v7
@@ -47,6 +48,7 @@ jobs:
           - "1.35.12" # renovate: datasource=go depName=k8s.io/kubernetes
           - "1.36.8" # renovate: datasource=go depName=k8s.io/kubernetes
           - "1.37.4" # renovate: datasource=go depName=k8s.io/kubernetes
+          - "1.38.0" # renovate: datasource=go depName=k8s.io/kubernetes
     name: lint (k8s ${{ matrix.k8s }})
     steps:
       - uses: actions/checkout@v7
@@ -71,6 +73,7 @@ jobs:
           - "1.35.12" # renovate: datasource=go depName=k8s.io/kubernetes
           - "1.36.8" # renovate: datasource=go depName=k8s.io/kubernetes
           - "1.37.4" # renovate: datasource=go depName=k8s.io/kubernetes
+          - "1.38.0" # renovate: datasource=go depName=k8s.io/kubernetes
     name: docker-build (k8s ${{ matrix.k8s }})
     steps:
       - uses: actions/checkout@v7
